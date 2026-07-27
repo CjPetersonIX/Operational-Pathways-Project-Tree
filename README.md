@@ -3,8 +3,14 @@
 **White Paper — Version 1.0**  
 July 27, 2026
 
-**Author**: Chaz J. Peterson  
-**Affiliation**: 9thRealm / Omnifusion AI
+---
+
+**Authored by**  
+Chaz J. Peterson  
+
+- GitHub: [CjPetersonIX](https://github.com/CjPetersonIX)  
+- LinkedIn: [cjpetersonix](https://www.linkedin.com/in/cjpetersonix)  
+- X: [CJPetersonIX](https://x.com/CJPetersonIX)
 
 ---
 
